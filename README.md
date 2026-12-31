@@ -14,15 +14,15 @@ Estudo de Ciência de Dados sobre os sinistros de trânsito registrados em **Mat
 
 ## 📌 Sumário Executivo
 
-Números do recorte até 29/09/2026:
+Números do recorte até 30/10/2026:
 
 - **Fonte de Dados:** Infosiga SP.
-- **Volume:** **4.126 registros** (`cod_ibge == 3529302`), dos quais 1.916 são notificações, quase sempre sem dados de vítimas e veículos.
+- **Volume:** **4.163 registros** (`cod_ibge == 3529302`), dos quais 1.929 são notificações, quase sempre sem dados de vítimas e veículos.
 - **Base comparável:** letalidade, gravidade por modal e modelo usam sinistros de 2019 em diante, sem notificações.
-- **Óbitos:** **150 vítimas** em 143 sinistros; 55% nas vias urbanas e 41% nas estradas e rodovias, com letalidade por registro de 2,2% e 14,7%.
-- **Choque e colisão:** a letalidade do choque é 4,29 vezes a da colisão (IC95% 2,73 a 6,74), diferença que ocorre nas vias urbanas e não nas rodovias.
-- **Dias:** 1,42 registros/dia nos dias úteis e 1,51 nos fins de semana (p = 0,107), com Sexta e Sábado nas maiores médias.
-- **Modelo (regressão logística):** estima se o sinistro teve ferido grave ou óbito, com ROC-AUC de 0,684 (0,5 equivale ao acaso). O modelo é exploratório e não prevê acidentes; suas limitações vêm da falta de dados como velocidade e alcoolemia.
+- **Óbitos:** **150 vítimas** em 143 sinistros; 55% nas vias urbanas e 41% nas estradas e rodovias, com letalidade por registro de 2,1% e 14,7%.
+- **Choque e colisão:** a letalidade do choque é 4,29 vezes a da colisão (IC95% 2,73 a 6,73), diferença que ocorre nas vias urbanas e não nas rodovias.
+- **Dias:** 1,42 registros/dia nos dias úteis e 1,50 nos fins de semana (p = 0,148), com Sexta e Sábado nas maiores médias.
+- **Modelo (regressão logística):** estima se o sinistro teve ferido grave ou óbito, com ROC-AUC de 0,687 (0,5 equivale ao acaso). O modelo é exploratório e não prevê acidentes; suas limitações vêm da falta de dados como velocidade e alcoolemia.
 
 ---
 
@@ -77,10 +77,10 @@ Os maiores volumes ocorrem às 17h, 18h e 19h, sem dado de fluxo de veículos qu
 
 | Tipo de Sinistro | Sinistros | Com óbito | Óbitos (pessoas) | Feridos graves (pessoas) | Letalidade |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Atropelamento** | 92 | 14 | 14 | 24 | **15,22%** |
-| **Choque** | 267 | 32 | 33 | 36 | **11,99%** |
-| **Outros** | 371 | 17 | 18 | 47 | **4,58%** |
-| **Colisão** | 1.360 | 38 | 40 | 182 | **2,79%** |
+| **Atropelamento** | 94 | 14 | 14 | 24 | **14,89%** |
+| **Choque** | 270 | 32 | 33 | 37 | **11,85%** |
+| **Outros** | 376 | 17 | 18 | 47 | **4,52%** |
+| **Colisão** | 1.374 | 38 | 40 | 185 | **2,77%** |
 | **Não disponível** | 78 | 0 | 0 | 5 | **0,00%** |
 
 ### 4. Dia da Semana e Hora do Dia
@@ -93,7 +93,7 @@ Razões de chance de desfecho grave ou fatal, com intervalo de 95%, mantendo as 
 ![Razões de chance no modelo de regressão logística](https://raw.githubusercontent.com/douglasagalbiatti/projeto-transito-matao/artefatos/output/graficos/razoes_chance_ml.png)
 
 ### 6. Mapas
-O [mapa interativo](https://github.com/douglasagalbiatti/projeto-transito-matao/blob/artefatos/output/graficos/mapa_acidentes.html) (baixe o HTML para abrir) e o mapa estático mostram 2.159 registros, sem notificações, que se concentram em poucas coordenadas repetidas. Parte dos pontos restantes também pode indicar uma referência, e não o local do impacto.
+O [mapa interativo](https://github.com/douglasagalbiatti/projeto-transito-matao/blob/artefatos/output/graficos/mapa_acidentes.html) (baixe o HTML para abrir) e o mapa estático mostram 2.180 registros, sem notificações, que se concentram em poucas coordenadas repetidas. Parte dos pontos restantes também pode indicar uma referência, e não o local do impacto.
 
 ---
 
